@@ -1,0 +1,4 @@
+- insert:
+    - id: math-stream-patch
+      name: '@local/dsh-math-stream-patch'
+      config: {}

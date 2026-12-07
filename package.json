@@ -1,0 +1,30 @@
+{
+  "name": "@local/dsh-math-stream-patch",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Conditional Host-side patch for matched multiline formulas whose opening and closing $$ share lines with TeX environments in newly generated DSH session replies.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "normalizer.js",
+    "stream.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test --test-isolation=none"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

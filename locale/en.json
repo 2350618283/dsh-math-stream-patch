@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Math stream compatibility",
+    "description": "Once enabled, fixes matched multiline formulas whose opening and closing $$ share lines with TeX environments in newly generated replies in DSH sessions. Equal-length delimiters are saved in those replies' session history; existing messages, ASAR files, auxiliary model calls, and delta-only streams without block-end stay unchanged. No manual trigger is needed. Disabling under Plugins affects only later replies; restart if DSH requests it."
+  }
+}
